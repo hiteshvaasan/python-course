@@ -1,4 +1,4 @@
-# Bill & Tip Splitter/27-12-2026/Assignment-02
+# Hitesh Vaasan/27 Dec 2026/Assignment-02
 
 print("=== Bill & Tip Splitter ===")
 
