@@ -1,7 +1,13 @@
-#Assignment-1/Hitesh/27-12-2026
+#Hitesh Vaasan/27 Dec 2026/assignment-1
 print("Hey Hi...!")
 print("Hello")
-print("....")
-print("="*12)
+print("Name : Hitesh Vaasan")
+print("City : Vellore")
+print("Build : professional applications")
+print("Why : To gain Knowledge")
+
+print("="*16)
 print('H','I','T','E','S','H',sep="->")
-print("="*12)
+print("="*16)
+print("="*30)
+print("Thanks for Module 0 , see you in Module 1!")
