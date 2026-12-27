@@ -1,2 +1,6 @@
 print("Hey Hi...!")
 print("Hello")
+print("....")
+print("="*12)
+print('H','I','T','E','S','H',sep="->")
+print("="*12)
